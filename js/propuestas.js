@@ -51,8 +51,9 @@
     var ro = new ResizeObserver(ajustar); ro.observe(cont);
 
     var actual = -1, reloj = null, espera = null, quieto = false;
+    var sinZonas = document.documentElement.dataset.zonas === 'no'; // «Solo vista general»: sin luz por lugar
     function encender(i) {
-      if (!formas[i]) return;
+      if (!formas[i] || sinZonas) return;
       actual = i; hueco.setAttribute('d', formas[i]); borde.setAttribute('d', formas[i]);
       botones.forEach(function (b, k) { b.classList.toggle('activa', k === i); });
       caminos.forEach(function (c, k) { c.classList.toggle('activa', k === i); });
@@ -82,6 +83,7 @@
 
     var hs = new URLSearchParams(location.hash.slice(1));
     if (hs.get('ver')) { cont.classList.add('depurar'); quieto = true; } // #…&ver=1 marca todos los lugares (para medir)
+    if (sinZonas) quieto = true;
     var z = +hs.get('z'); // para capturas: #…&z=3 deja encendido el lugar 3
     if (z) { quieto = true; encender(z - 1); }
     else if (!quieto) { espera = setTimeout(function () { encender(0); recorrer(); }, 1200); }

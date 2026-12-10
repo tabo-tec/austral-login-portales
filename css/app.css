@@ -371,3 +371,7 @@ p { margin: 0; }
 .luz-on .esc-svg .brillo { opacity: 1; }
 .esc-svg .velo { fill: rgba(0, 14, 34, .46); }
 .depurar .esc-svg .forma { fill: rgba(255, 199, 44, .5); opacity: 1; animation: none; }
+
+/* «Solo vista general»: sin brillo en reposo, sin foco y sin etiquetas */
+:root[data-zonas="no"] .esc-svg, :root[data-zonas="no"] .zona { display: none; }
+#gal-zonas[aria-pressed="false"] { color: #C0CEE5; }

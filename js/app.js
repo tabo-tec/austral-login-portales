@@ -97,6 +97,19 @@
   tema(guardado || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'));
   btnTema.addEventListener('click', function () { tema(document.documentElement.dataset.tema === 'oscuro' ? 'claro' : 'oscuro'); });
 
+  // Zonas iluminadas o solo la vista general, guardado en el navegador
+  var btnZonas = document.getElementById('gal-zonas');
+  function zonas(si) {
+    document.documentElement.dataset.zonas = si ? 'si' : 'no';
+    try { localStorage.setItem('al-login-zonas', si ? 'si' : 'no'); } catch (e) {}
+    btnZonas.setAttribute('aria-pressed', si);
+    btnZonas.innerHTML = AL.svg('ojo') + '<span>' + (si ? 'Zonas iluminadas' : 'Solo vista general') + '</span>';
+    btnZonas.title = si ? 'Cambiar a solo la vista general, sin iluminar los lugares' : 'Volver a iluminar los lugares de la escena';
+  }
+  var zGuardado = null; try { zGuardado = localStorage.getItem('al-login-zonas'); } catch (e) {}
+  zonas(zGuardado !== 'no');
+  btnZonas.addEventListener('click', function () { zonas(document.documentElement.dataset.zonas === 'no'); pintar(); });
+
   function presentar() { document.body.classList.toggle('gal-ocultar'); }
   // Teclas: 1 a 4 cambian de escena, P pasa al portal siguiente (Shift + P al anterior), H oculta la barra
   document.addEventListener('keydown', function (e) {
