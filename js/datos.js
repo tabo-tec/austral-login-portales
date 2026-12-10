@@ -54,102 +54,58 @@ function portal(id, nombre, corto, comunicado, lugares, puntos) {
 portal('proveedores', 'Portal de Proveedores', 'Proveedores',
   ['Cierre Contable Ejercicio 2026', 'Revisa la fecha límite para presentar facturas, notas de débito y guías de remisión del año.'],
   [['Muelle', 'Armadores'], ['Planta', 'Informe de trabajo y Alcance Técnico'], ['Andén de recepción', 'Pedidos y Acta de Entrega'], ['Báscula', 'Transportes'], ['Garita de ingreso', 'SSO y Conflicto de Interés']],
-  { maqueta: [[38, 13, 10, 8], [82, 14, 10, 13], [58, 50, 13, 12], [56, 74, 8, 11], [87, 70, 6, 11]],
-    aerea: [[14, 29], [82, 18], [82, 57], [66, 79], [83, 84]],
-    cenital: [[30, 14], [69, 12], [70, 50], [69, 80], [84, 78]],
-    mar: [[36, 38], [60, 22], [66, 42], [75, 58], [90, 55]],
-    neblina: [[37, 38], [73, 20], [63, 50], [48, 72], [74, 67]] });
+  { aerea: [[33, 32, 7, 4], [70, 25, 14, 8], [77, 42, 10, 8], [55, 60, 7, 8], [81, 62, 8, 9]] });
 
 portal('almacenes', 'Portal de Almacenes', 'Almacenes',
   ['Toma de inventarios', 'Revisa el cronograma de conteo de materiales de tu sede.'],
-  [['Muelle de embarque', 'Embarques de exportación'], ['Recepción', 'Recepción de Materiales'], ['Racks', 'Stock de Materiales y Toma de Inventarios'], ['Patio de insumos', 'Gestión de vida útil'], ['Despacho', 'Guías de Remisión y Vale de acompañamiento']],
-  { maqueta: [[37, 13], [40, 63], [70, 38], [51, 80], [92, 60]],
-    aerea: [[22, 22], [67, 36], [84, 42], [30, 67], [71, 80]],
-    cenital: [[34, 11], [69, 80], [74, 47], [61, 70], [91, 57]],
-    mar: [[36, 37], [75, 64], [75, 40], [65, 58], [92, 47]],
-    neblina: [[37, 31], [48, 72], [72, 44], [46, 61], [93, 52]] });
+  [['Pallets de exportación', 'Embarques de exportación'], ['Recepción', 'Recepción de Materiales'], ['Racks', 'Stock de Materiales y Toma de Inventarios'], ['Patio de insumos', 'Gestión de vida útil'], ['Despacho', 'Guías de Remisión y Vale de acompañamiento']],
+  { aerea: [[56, 68, 6, 5], [48, 56, 5, 8], [39, 55, 4, 8], [88, 78, 9, 6], [72, 62, 9, 9]] });
 
 portal('flota', 'Portal de Flota', 'Flota',
   ['Temporada de pesca 2027-I', 'Revisa los turnos de descarga y las órdenes de operación vigentes.'],
-  [['Bahía', 'Órdenes de Operaciones'], ['Tanques', 'Control de combustible'], ['Barcos de terceros', 'Compra de Materia Prima'], ['Muelle', 'Gestión de Tripulantes'], ['Chata de descarga', 'Turnos de Descarga']],
-  { maqueta: [[12, 19, 7, 8], [62, 16, 8, 11], [43, 36, 9, 10], [80, 63, 9, 9], [63, 52, 11, 10]],
-    aerea: [[80, 72], [93, 23], [70, 27], [80, 34], [66, 46]],
-    cenital: [[22, 12], [75, 8], [43, 33], [52, 22], [42, 64]],
-    mar: [[38, 68], [63, 22], [42, 40], [56, 52], [41, 57]],
-    neblina: [[43, 46, 7, 8], [80, 25, 6, 6], [55, 33, 6, 8], [75, 80, 8, 10], [86, 60, 9, 9]] });
+  [['Embarcación zarpando', 'Órdenes de Operaciones'], ['Tanques', 'Control de combustible'], ['Barcos de terceros', 'Compra de Materia Prima'], ['Muelle', 'Gestión de Tripulantes'], ['Chata de descarga', 'Turnos de Descarga']],
+  { aerea: [[68, 67, 10, 9], [90, 29, 6, 4], [40, 37, 13, 5], [80, 45, 8, 5], [93, 46, 5, 3]] });
 
 portal('mantflota', 'Portal de Mantenimiento de Flota', 'Mantenimiento Flota',
   ['Actas de veda', 'Registra las actas de veda de cada embarcación antes del cierre del mes.'],
-  [['Varadero', 'Actas de Veda'], ['Barco amarrado', 'Mantenimiento Autónomo'], ['Taller naval', 'Garantías'], ['Muelle', 'Disponibilidad de Flota'], ['Astillero', 'Presupuestos CAPEX']],
-  { maqueta: [[66, 47, 10, 14], [40, 56, 5, 11], [57, 14, 13, 12], [25, 12, 7, 9], [88, 28, 8, 11]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[69, 50, 8, 13], [42, 60, 4, 10], [55, 18, 12, 10], [36, 15, 5, 9], [90, 30, 8, 11]] },
-    cenital: [[60, 72, 6, 14], [41, 60, 5, 13], [62, 20, 12, 16], [38, 12, 6, 10], [84, 60, 6, 16]],
-    mar: [[65, 46, 10, 12], [38, 60, 7, 8], [48, 38, 10, 10], [44, 55, 6, 6], [85, 38, 10, 9]],
-    neblina: [[66, 30, 6, 8], [50, 58, 9, 11], [88, 50, 10, 13], [78, 88, 8, 7], [95, 27, 5, 6]] });
+  [['Varadero', 'Actas de Veda'], ['Barco amarrado', 'Mantenimiento Autónomo'], ['Taller naval', 'Garantías'], ['Muelle', 'Disponibilidad de Flota'], ['Travel lift', 'Presupuestos CAPEX']],
+  { aerea: [[76, 52, 12, 11], [61, 54, 6, 7], [92, 50, 7, 10], [62, 72, 12, 5], [33, 50, 8, 10]] });
 
 portal('calidad', 'Portal de Calidad', 'Calidad',
   ['Evaluación de materia prima', 'Recuerda registrar la evaluación de cada descarga de chata.'],
-  [['Chata de descarga', 'Evaluación de Materia Prima'], ['Laboratorio', 'Resultados de Análisis'], ['Línea de ensaque', 'Calidad NIR'], ['Rumas de harina', 'Evaluación de Harina (SGS)'], ['Cámaras de frío', 'Congelado']],
-  { maqueta: [[82, 78, 10, 10], [48, 50, 7, 10], [60, 35, 9, 10], [25, 17, 6, 5], [82, 18, 10, 12]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[82, 80, 10, 7], [51, 60, 10, 8], [70, 40, 7, 9], [49, 38, 6, 7], [91, 30, 6, 10]] },
-    cenital: [[73, 88, 8, 6], [48, 73, 8, 7], [67, 52, 5, 13], [49, 44, 7, 10], [85, 40, 9, 13]],
-    mar: [[90, 80, 8, 6], [50, 59, 12, 8], [69, 46, 7, 7], [42, 45, 8, 5], [93, 38, 6, 10]],
-    neblina: [[37, 49, 4, 5], [55, 53, 10, 10], [78, 58, 9, 8], [82, 80, 12, 12], [90, 40, 8, 10]] });
+  [['Bahía de descarga', 'Evaluación de Materia Prima'], ['Laboratorio', 'Resultados de Análisis'], ['Línea de ensaque', 'Calidad NIR'], ['Rumas de harina', 'Evaluación de Harina (SGS)'], ['Cámaras de frío', 'Congelado']],
+  { aerea: [[45, 33, 8, 3], [72, 70, 14, 13], [88, 58, 8, 10], [37, 57, 13, 8], [62, 37, 7, 6]] });
 
 portal('mantplanta', 'Portal de Mantenimiento de Planta', 'Mantenimiento Planta',
   ['Avisos pendientes', 'Revisa los avisos de mantenimiento asignados a tu sede.'],
-  [['Equipos de planta', 'Avisos'], ['Taller', 'Consulta ODM'], ['Camioneta de mantenimiento', 'Asignación de trabajos'], ['Chata y tubería', 'Parámetros de Descarga'], ['Caseta de mantenimiento', 'Técnicos por Sede']],
-  { maqueta: [[55, 30, 12, 10], [75, 57, 10, 10], [93, 62, 4, 5], [82, 85, 10, 7], [49, 70, 6, 7]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[58, 30, 12, 9], [80, 58, 8, 10], [90, 65, 4, 5], [80, 85, 10, 7], [48, 68, 6, 7]] },
-    cenital: [[58, 30, 12, 10], [68, 62, 9, 9], [77, 73, 3, 5], [68, 90, 9, 5], [43, 70, 5, 8]],
-    mar: [[55, 35, 12, 8], [72, 60, 10, 9], [92, 67, 4, 4], [75, 85, 11, 6], [49, 64, 6, 6]],
-    neblina: [[55, 38, 12, 8], [70, 58, 10, 10], [88, 63, 4, 4], [77, 82, 11, 7], [44, 66, 6, 7]] });
+  [['Equipos de planta', 'Avisos'], ['Taller', 'Consulta ODM'], ['Camioneta de mantenimiento', 'Asignación de trabajos'], ['Bombas y tuberías', 'Parámetros de Descarga'], ['Línea de cocinas', 'Técnicos por Sede']],
+  { aerea: [[45, 57, 12, 12], [85, 60, 8, 10], [71, 72, 4, 5], [58, 66, 6, 6], [36, 47, 6, 7]] });
 
 portal('ventas', 'Portal de Ventas', 'Ventas',
   ['Cierre de pedidos nacionales', 'Confirma los pedidos del mes antes del cierre de despacho.'],
-  [['Carguío', 'Pedido Nacional'], ['Almacén y tanques', 'Reportes CHI'], ['Muelle de embarque', 'Shipment Simulator'], ['Patio de despacho', 'Reporte de Entrega'], ['Oficinas', 'Indicadores Power BI']],
-  { maqueta: [[50, 51, 7, 8], [44, 22, 8, 10], [85, 25, 10, 12], [72, 84, 9, 6], [85, 58, 9, 10]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[47, 57, 5, 8], [45, 22, 6, 10], [86, 25, 9, 14], [62, 88, 10, 6], [80, 67, 10, 9]] },
-    cenital: [[52, 72, 4, 8], [45, 28, 7, 12], [91, 40, 5, 20], [55, 90, 10, 5], [70, 80, 7, 8]],
-    mar: [[51, 57, 6, 7], [40, 28, 10, 10], [86, 30, 10, 12], [64, 88, 10, 5], [85, 68, 10, 9]],
-    neblina: [[45, 58, 5, 8], [38, 22, 8, 10], [82, 30, 9, 12], [65, 84, 9, 6], [82, 62, 10, 9]] });
+  [['Carguío', 'Pedido Nacional'], ['Almacén y tanques', 'Reportes CHI'], ['Muelle de embarque', 'Shipment Simulator'], ['Patio de despacho', 'Reporte de Entrega'], ['Contenedores', 'Indicadores Power BI']],
+  { aerea: [[86, 60, 6, 5], [90, 40, 8, 5], [57, 49, 14, 10], [80, 55, 4, 4], [97, 67, 3, 9]] });
 
 portal('seguridad', 'Portal de Seguridad Patrimonial', 'Seguridad Patrimonial',
   ['Programación de visitas', 'Registra las visitas de la semana antes de su llegada.'],
-  [['Garita', 'Gestión de ingresos'], ['Estacionamiento de visitas', 'Programación de visitas'], ['Carguío', 'Control de PPTT'], ['Carretera', 'Custodia de Transporte'], ['Muro perimétrico', 'Reportes de Inspección']],
-  { maqueta: [[63, 57, 7, 7], [44, 62, 5, 9], [76, 38, 10, 8], [88, 64, 8, 10], [40, 32, 4, 8]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[61, 66, 6, 8], [46, 72, 5, 8], [70, 42, 9, 8], [88, 58, 6, 14], [45, 19, 3, 6]] },
-    cenital: [[70, 77, 5, 6], [50, 82, 5, 8], [64, 54, 10, 6], [91, 60, 4, 18], [44, 30, 4, 8]],
-    mar: [[70, 58, 6, 7], [60, 62, 5, 5], [64, 44, 10, 8], [90, 35, 5, 8], [91, 52, 4, 8]],
-    neblina: [[74, 61, 6, 6], [57, 63, 5, 6], [65, 48, 10, 8], [93, 38, 5, 10], [36, 30, 4, 9]] });
+  [['Garita', 'Gestión de ingresos'], ['Estacionamiento de visitas', 'Programación de visitas'], ['Control de salida', 'Control de PPTT'], ['Carretera', 'Custodia de Transporte'], ['Muro perimétrico', 'Reportes de Inspección']],
+  { aerea: [[55, 42, 4, 6], [87, 59, 9, 5], [73, 47, 7, 5], [48, 72, 9, 12], [79, 78, 10, 8]] });
 
 portal('colaborador', 'Portal del Colaborador', 'Colaborador',
   ['Vacaciones 2027', 'Revisa tu programación de vacaciones y solicita tus fechas.'],
   [['Entrada del personal', 'Gestión de asistencia'], ['Comedor', 'Gestión Alimentaria'], ['Estacionamiento', 'Pase Vehicular'], ['Oficinas', 'Reserva de Estación de Trabajo'], ['Área de descanso', 'Vacaciones']],
-  { maqueta: [[68, 74, 8, 7], [78, 52, 10, 9], [44, 50, 6, 9], [55, 28, 10, 9], [84, 30, 10, 6]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[64, 82, 8, 6], [72, 57, 10, 9], [42, 55, 5, 9], [52, 30, 10, 10], [80, 32, 9, 6]] },
-    cenital: [[70, 85, 8, 6], [74, 65, 8, 9], [47, 52, 5, 12], [55, 30, 7, 9], [85, 35, 6, 6]],
-    mar: [[68, 73, 10, 8], [82, 52, 9, 7], [43, 54, 5, 7], [51, 38, 10, 8], [82, 37, 9, 5]],
-    neblina: [[63, 78, 9, 7], [80, 58, 10, 8], [42, 58, 5, 9], [49, 38, 10, 8], [82, 40, 9, 6]] });
+  { aerea: [[80, 58, 9, 5], [95, 56, 4, 5], [65, 52, 8, 5], [82, 40, 10, 9], [88, 75, 8, 8]] });
 
 portal('produccion', 'Portal de Producción', 'Producción',
   ['Plan de veda', 'Revisa el plan de mantenimiento de planta durante la veda.'],
-  [['Planta de harina y aceite', 'Producción CHI'], ['Planta de congelado', 'Producción CHD'], ['Pozas y cocinas', 'Control de Proceso'], ['Almacén de planta', 'Requerimiento Planta'], ['Sector en veda', 'Plan de Veda']],
-  { maqueta: [[52, 18, 10, 10], [85, 33, 8, 9], [45, 48, 10, 9], [67, 70, 8, 10], [91, 70, 5, 13]],
-    aerea: { panel: 'izq', foco: [.75, .5], p: [[50, 18, 9, 9], [80, 32, 8, 9], [42, 46, 9, 9], [70, 72, 8, 9], [93, 72, 6, 12]] },
-    cenital: [[65, 15, 12, 9], [88, 45, 7, 13], [44, 32, 8, 9], [54, 82, 10, 9], [82, 86, 7, 9]],
-    mar: [[60, 26, 10, 9], [83, 42, 8, 8], [48, 55, 12, 7], [69, 80, 7, 8], [93, 80, 6, 13]],
-    neblina: [[66, 30, 10, 8], [82, 47, 8, 7], [48, 55, 12, 7], [68, 77, 7, 8], [92, 78, 6, 12]] });
+  [['Secadores', 'Producción CHI'], ['Planta de congelado', 'Producción CHD'], ['Pozas y cocinas', 'Control de Proceso'], ['Almacén de planta', 'Requerimiento Planta'], ['Tanques y equipos', 'Plan de Veda']],
+  { aerea: [[47, 37, 10, 9], [87, 23, 8, 6], [67, 30, 10, 7], [52, 73, 11, 10], [79, 76, 8, 8]] });
 
 
 AL.orden = AL.orden.filter(function (id) { return AL.portales[id]; });
 
-/* Las 4 escenas (10/12/2026, noche). Omar sacó las de render 3D (Maqueta y Neblina) y sumó la Clásica:
-   foto real de Austral (kit de marca, Foto-VISION) igual para todos los portales, sin lugares que iluminar. */
-AL.clasica = { img: (window.AL_IMG && window.AL_IMG['img/clasica.jpg']) || 'img/clasica.jpg', zonas: [] };
+/* Una sola escena por portal (10/12/2026, noche): su vista aérea propia, distinta en cada portal
+   (sede, hora y ángulo diferentes). Se quitaron Clásica, Cenital y Desde el mar, y con ellas el selector. */
 AL.propuestas = [
-  { n: 1, id: 'clasica', escena: 'clasica', panel: 'izq', tinte: 'azul', foco: [.6, .5], nombre: 'Clásica', idea: 'Foto real de una embarcación de Austral en el mar.' },
-  { n: 2, id: 'aerea', escena: 'aerea', panel: 'centro', tinte: 'claro', foco: [.5, .5], nombre: 'Vista aérea', idea: 'Foto aérea de la operación al amanecer.' },
-  { n: 3, id: 'cenital', escena: 'cenital', panel: 'izq', tinte: 'claro', foco: [.75, .5], nombre: 'Vista cenital', idea: 'La operación vista desde arriba, como un plano real.' },
-  { n: 4, id: 'mar', escena: 'mar', panel: 'izq', tinte: 'claro', foco: [.35, .5], nombre: 'Desde el mar', idea: 'Dron sobre el mar al atardecer, mirando la operación.' }
+  { n: 1, id: 'aerea', escena: 'aerea', panel: 'izq', tinte: 'claro', foco: [.7, .5], nombre: 'Vista aérea', idea: 'Vista aérea propia de cada portal.' }
 ];
