@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="claro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Login Austral · Prototipo</title>
+  <meta name="description" content="Prototipo de Myper: login de 10 portales de Austral Group, con 4 escenas cada uno. No es el sistema real.">
+  <link rel="icon" href="img/austral-favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Figtree:wght@600;700&display=swap">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="top">
+    <img class="top-logo" src="img/austral-horizontal-blanco.png" alt="Austral Group, Austevoll Seafood Company" width="880" height="199">
+    <label class="top-portal"><span class="vh">Portal</span><select id="gal-portal"></select></label>
+  </header>
+
+  <main class="escenario" aria-live="polite"></main>
+
+  <footer class="pie">
+    <div class="pie-ctl" role="group" aria-label="Escena de fondo">
+      <span class="pie-eti">Escena</span>
+      <div class="gal-tabs" role="tablist" aria-label="Escenas"></div>
+    </div>
+    <div class="pie-ctl">
+      <button class="pie-btn gal-elegir" id="gal-elegir" type="button" aria-pressed="false"></button>
+      <button class="pie-btn" id="gal-resumen" type="button"></button>
+      <button class="pie-btn pie-ico" id="gal-tema" type="button"></button>
+    </div>
+    <p class="pie-nota">Prototipo de Myper · no ingreses datos reales</p>
+  </footer>
+
+  <dialog class="resumen" id="resumen" aria-labelledby="resumen-t">
+    <div class="resumen-cab"><h2 id="resumen-t">Escena elegida por portal</h2><button type="button" class="aviso-x" id="resumen-x" aria-label="Cerrar">×</button></div>
+    <p class="resumen-ayuda">En cada portal, elige la escena y marca «Esta es la correcta». La elección queda guardada en este navegador.</p>
+    <ol class="resumen-lista" id="resumen-lista"></ol>
+    <div class="resumen-pie"><button type="button" class="pie-btn resumen-copiar" id="resumen-copiar">Copiar el resumen</button><button type="button" class="pie-btn" id="resumen-borrar">Borrar elecciones</button></div>
+  </dialog>
+
+  <script src="js/datos.js"></script>
+  <script src="js/formas.js"></script>
+  <script src="js/formulario.js"></script>
+  <script src="js/propuestas.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
