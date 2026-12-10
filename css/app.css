@@ -362,3 +362,12 @@ p { margin: 0; }
 @media (max-width: 900px) { .esc-svg { display: none; } }
 @media (max-width: 420px) { .top-portal select { max-width: 150px; text-overflow: ellipsis; } .top-logo { width: 150px; } }
 .fm-spin { border-top-color: #4F84B9; }
+
+/* Revisión 6 (pedido de Omar): sin trazos ni esquinas. Luz suave con la forma redondeada del lugar. */
+.esc-svg .forma { fill: rgba(255, 244, 220, .16); stroke: none; stroke-dasharray: none; opacity: .55; transition: opacity .4s, fill .4s; animation: respira2 3.6s ease-in-out infinite; }
+@keyframes respira2 { 50% { opacity: .2; } }
+.esc-svg .forma:hover, .esc-svg .forma.activa { stroke: none; opacity: 0; animation: none; }
+.esc-svg .brillo { fill: rgba(255, 240, 210, .22); opacity: 0; transition: opacity .5s; pointer-events: none; }
+.luz-on .esc-svg .brillo { opacity: 1; }
+.esc-svg .velo { fill: rgba(0, 14, 34, .46); }
+.depurar .esc-svg .forma { fill: rgba(255, 199, 44, .5); opacity: 1; animation: none; }

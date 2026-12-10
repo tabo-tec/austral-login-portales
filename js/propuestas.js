@@ -14,7 +14,7 @@
   var PASO = 3400, W = 1672, H = 941, n = 0;
   function cajaDe(d) {
     var xs = [], ys = [];
-    d.replace(/[ML](\d+),(\d+)/g, function (_, x, y) { xs.push(+x); ys.push(+y); });
+    d.replace(/[ML](-?\d+),(-?\d+)/g, function (_, x, y) { xs.push(+x); ys.push(+y); });
     return { x0: Math.min.apply(0, xs), x1: Math.max.apply(0, xs), y0: Math.min.apply(0, ys), y1: Math.max.apply(0, ys) };
   }
   function escena(el, datos, foco, panel, formas) {
@@ -22,13 +22,16 @@
     var corte = panel === 'der' ? 45 : 70; // la etiqueta se abre hacia el lado libre
     var cont = el.querySelector('.esc'), id = 'm' + n;
     formas = formas || [];
+    // Sin líneas: el lugar activo se aclara con una luz de borde suave y el resto se oscurece;
+    // en reposo, cada lugar tiene un brillo tenue que respira, para que se sepa dónde pasar el mouse.
     var svg = formas.length ? '<svg class="esc-svg" viewBox="0 0 ' + W + ' ' + H + '" preserveAspectRatio="none" aria-hidden="true">' +
-      '<defs><filter id="' + id + 'f" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation="5"/></filter>' +
-      '<filter id="' + id + 'g" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>' +
+      '<defs><filter id="' + id + 'f" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="14"/></filter>' +
+      '<filter id="' + id + 's" x="-10%" y="-10%" width="120%" height="120%"><feGaussianBlur stdDeviation="10"/></filter>' +
       '<mask id="' + id + 'k"><rect width="' + W + '" height="' + H + '" fill="#fff"/><path class="hueco" d="" fill="#000" filter="url(#' + id + 'f)"/></mask></defs>' +
       '<rect class="velo" width="' + W + '" height="' + H + '" mask="url(#' + id + 'k)"/>' +
-      formas.map(function (d, i) { return '<path class="forma" data-i="' + i + '" d="' + d + '"/>'; }).join('') +
-      '<path class="borde" d="" filter="url(#' + id + 'g)"/></svg>' : '';
+      '<path class="brillo" d="" filter="url(#' + id + 's)"/>' +
+      '<g class="formas" filter="url(#' + id + 's)">' + formas.map(function (d, i) { return '<path class="forma" data-i="' + i + '" d="' + d + '"/>'; }).join('') + '</g>' +
+      '</svg>' : '';
     cont.innerHTML = '<div class="esc-lienzo"><img class="esc-img" src="' + datos.img + '" alt="" width="' + W + '" height="' + H + '">' + svg +
       datos.zonas.map(function (z, i) {
         var c = formas[i] ? cajaDe(formas[i]) : { x0: (z[0] - 5) * W / 100, x1: (z[0] + 5) * W / 100, y0: (z[1] - 5) * H / 100, y1: (z[1] + 5) * H / 100 };
@@ -38,7 +41,7 @@
           '<span class="zona-info"><b>' + z[2] + '</b><span>' + z[3] + '</span></span></button>';
       }).join('') + '</div>';
     var lienzo = cont.firstChild, AR = W / H, botones = lienzo.querySelectorAll('.zona'), caminos = lienzo.querySelectorAll('.forma');
-    var hueco = lienzo.querySelector('.hueco'), borde = lienzo.querySelector('.borde');
+    var hueco = lienzo.querySelector('.hueco'), borde = lienzo.querySelector('.brillo');
     function ajustar() {
       var Wc = cont.clientWidth, Hc = cont.clientHeight, w = Math.max(Wc, Hc * AR), h = w / AR;
       lienzo.style.width = w + 'px'; lienzo.style.height = h + 'px';
