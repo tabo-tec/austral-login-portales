@@ -54,42 +54,42 @@ function portal(id, nombre, corto, comunicado, lugares, puntos) {
 portal('proveedores', 'Portal de Proveedores', 'Proveedores',
   ['Cierre Contable Ejercicio 2026', 'Revisa la fecha límite para presentar facturas, notas de débito y guías de remisión del año.'],
   [['Muelle', 'Armadores'], ['Planta', 'Informe de trabajo y Alcance Técnico'], ['Andén de recepción', 'Pedidos y Acta de Entrega'], ['Báscula', 'Transportes'], ['Garita de ingreso', 'SSO y Conflicto de Interés']],
-  { aerea: [[33, 32, 7, 4], [70, 25, 14, 8], [77, 42, 10, 8], [55, 60, 7, 8], [81, 62, 8, 9]] });
+  { aerea: [[32, 30, 6, 3], [68, 22, 14, 9], [58, 38, 10, 6], [43, 55, 6, 9], [72, 65, 10, 10]] });
 
 portal('almacenes', 'Portal de Almacenes', 'Almacenes',
   ['Toma de inventarios', 'Revisa el cronograma de conteo de materiales de tu sede.'],
-  [['Pallets de exportación', 'Embarques de exportación'], ['Recepción', 'Recepción de Materiales'], ['Racks', 'Stock de Materiales y Toma de Inventarios'], ['Patio de insumos', 'Gestión de vida útil'], ['Despacho', 'Guías de Remisión y Vale de acompañamiento']],
-  { aerea: [[56, 68, 6, 5], [48, 56, 5, 8], [39, 55, 4, 8], [88, 78, 9, 6], [72, 62, 9, 9]] });
+  [['Oficina de embarques', 'Embarques de exportación'], ['Recepción', 'Recepción de Materiales'], ['Racks', 'Stock de Materiales y Toma de Inventarios'], ['Patio de insumos', 'Gestión de vida útil'], ['Despacho', 'Guías de Remisión y Vale de acompañamiento']],
+  { aerea: [[62, 58, 3, 5], [69, 60, 10, 6], [90, 52, 9, 14], [94, 72, 5, 4], [82, 65, 4, 7]] });
 
 portal('flota', 'Portal de Flota', 'Flota',
   ['Temporada de pesca 2027-I', 'Revisa los turnos de descarga y las órdenes de operación vigentes.'],
   [['Embarcación zarpando', 'Órdenes de Operaciones'], ['Tanques', 'Control de combustible'], ['Barcos de terceros', 'Compra de Materia Prima'], ['Muelle', 'Gestión de Tripulantes'], ['Chata de descarga', 'Turnos de Descarga']],
-  { aerea: [[68, 67, 10, 9], [90, 29, 6, 4], [40, 37, 13, 5], [80, 45, 8, 5], [93, 46, 5, 3]] });
+  { aerea: [[35, 63, 7, 7], [74, 38, 4, 4], [25, 38, 12, 4], [60, 37, 5, 2], [56, 49, 6, 3]] });
 
 portal('mantflota', 'Portal de Mantenimiento de Flota', 'Mantenimiento Flota',
   ['Actas de veda', 'Registra las actas de veda de cada embarcación antes del cierre del mes.'],
   [['Varadero', 'Actas de Veda'], ['Barco amarrado', 'Mantenimiento Autónomo'], ['Taller naval', 'Garantías'], ['Muelle', 'Disponibilidad de Flota'], ['Travel lift', 'Presupuestos CAPEX']],
-  { aerea: [[76, 52, 12, 11], [61, 54, 6, 7], [92, 50, 7, 10], [62, 72, 12, 5], [33, 50, 8, 10]] });
+  { aerea: [[50, 46, 6, 6], [62, 44, 7, 7], [92, 45, 6, 12], [60, 75, 14, 8], [76, 40, 16, 18]] });
 
 portal('calidad', 'Portal de Calidad', 'Calidad',
   ['Evaluación de materia prima', 'Recuerda registrar la evaluación de cada descarga de chata.'],
   [['Bahía de descarga', 'Evaluación de Materia Prima'], ['Laboratorio', 'Resultados de Análisis'], ['Línea de ensaque', 'Calidad NIR'], ['Rumas de harina', 'Evaluación de Harina (SGS)'], ['Cámaras de frío', 'Congelado']],
-  { aerea: [[45, 33, 8, 3], [72, 70, 14, 13], [88, 58, 8, 10], [37, 57, 13, 8], [62, 37, 7, 6]] });
+  { aerea: [[45, 29, 6, 2], [70, 63, 18, 12], [80, 30, 8, 12], [44, 47, 10, 6], [73, 22, 6, 8]] });
 
 portal('mantplanta', 'Portal de Mantenimiento de Planta', 'Mantenimiento Planta',
   ['Avisos pendientes', 'Revisa los avisos de mantenimiento asignados a tu sede.'],
-  [['Equipos de planta', 'Avisos'], ['Taller', 'Consulta ODM'], ['Camioneta de mantenimiento', 'Asignación de trabajos'], ['Bombas y tuberías', 'Parámetros de Descarga'], ['Línea de cocinas', 'Técnicos por Sede']],
-  { aerea: [[45, 57, 12, 12], [85, 60, 8, 10], [71, 72, 4, 5], [58, 66, 6, 6], [36, 47, 6, 7]] });
+  [['Equipos de planta', 'Avisos'], ['Taller', 'Consulta ODM'], ['Camioneta de mantenimiento', 'Asignación de trabajos'], ['Bombas y tuberías', 'Parámetros de Descarga'], ['Caseta de mantenimiento', 'Técnicos por Sede']],
+  { aerea: [[42, 40, 10, 12], [87, 50, 8, 15], [94, 65, 4, 4], [38, 72, 9, 6], [62, 63, 9, 11]] });
 
 portal('ventas', 'Portal de Ventas', 'Ventas',
   ['Cierre de pedidos nacionales', 'Confirma los pedidos del mes antes del cierre de despacho.'],
-  [['Carguío', 'Pedido Nacional'], ['Almacén y tanques', 'Reportes CHI'], ['Muelle de embarque', 'Shipment Simulator'], ['Patio de despacho', 'Reporte de Entrega'], ['Contenedores', 'Indicadores Power BI']],
-  { aerea: [[86, 60, 6, 5], [90, 40, 8, 5], [57, 49, 14, 10], [80, 55, 4, 4], [97, 67, 3, 9]] });
+  [['Carguío', 'Pedido Nacional'], ['Almacén y tanques', 'Reportes CHI'], ['Muelle de embarque', 'Shipment Simulator'], ['Patio de despacho', 'Reporte de Entrega'], ['Oficinas', 'Indicadores Power BI']],
+  { aerea: [[75, 57, 4, 3], [91, 40, 7, 8], [63, 52, 9, 10], [84, 57, 4, 4], [92, 57, 6, 5]] });
 
 portal('seguridad', 'Portal de Seguridad Patrimonial', 'Seguridad Patrimonial',
   ['Programación de visitas', 'Registra las visitas de la semana antes de su llegada.'],
   [['Garita', 'Gestión de ingresos'], ['Estacionamiento de visitas', 'Programación de visitas'], ['Control de salida', 'Control de PPTT'], ['Carretera', 'Custodia de Transporte'], ['Muro perimétrico', 'Reportes de Inspección']],
-  { aerea: [[55, 42, 4, 6], [87, 59, 9, 5], [73, 47, 7, 5], [48, 72, 9, 12], [79, 78, 10, 8]] });
+  { aerea: [[55, 42, 9, 8], [77, 43, 6, 4], [63, 49, 5, 4], [42, 68, 14, 12], [91, 40, 5, 13]] });
 
 portal('colaborador', 'Portal del Colaborador', 'Colaborador',
   ['Vacaciones 2027', 'Revisa tu programación de vacaciones y solicita tus fechas.'],
@@ -99,7 +99,7 @@ portal('colaborador', 'Portal del Colaborador', 'Colaborador',
 portal('produccion', 'Portal de Producción', 'Producción',
   ['Plan de veda', 'Revisa el plan de mantenimiento de planta durante la veda.'],
   [['Secadores', 'Producción CHI'], ['Planta de congelado', 'Producción CHD'], ['Pozas y cocinas', 'Control de Proceso'], ['Almacén de planta', 'Requerimiento Planta'], ['Tanques y equipos', 'Plan de Veda']],
-  { aerea: [[47, 37, 10, 9], [87, 23, 8, 6], [67, 30, 10, 7], [52, 73, 11, 10], [79, 76, 8, 8]] });
+  { aerea: [[63, 52, 13, 8], [18, 17, 9, 5], [44, 21, 9, 3], [83, 78, 13, 12], [46, 31, 6, 5]] });
 
 
 AL.orden = AL.orden.filter(function (id) { return AL.portales[id]; });
